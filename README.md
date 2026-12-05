@@ -1,8 +1,9 @@
-# Installation GitHub Pages
-1. Décompressez le ZIP.
-2. Créez un dépôt GitHub et importez les fichiers à sa racine.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-4. Ouvrez l’adresse publiée. En local, ouvrez index.html.
-Aucune dépendance externe.
+# Cut-out Studio 2
+Ouvrir index.html dans un navigateur moderne. Aucun serveur requis. Pour GitHub Pages, déposer les fichiers à la racine du dépôt puis Settings > Pages > Deploy from a branch > main / (root).
 
-Importez vos images, choisissez les pivots, puis enregistrez des poses à différents temps. Le bouton Démo crée un personnage. Le cycle marche utilise les noms bras/jambe et gauche/droite. Le parent utilise des coordonnées locales : repositionnez le morceau après changement de parent. Les bulles durent 3 secondes. Les images sont incorporées au SVG exporté. Import Discord automatique non inclus : saisissez les dialogues manuellement. Prototype sans historique annuler/refaire.
+- Marcher / Discuter : animation du personnage sélectionné. Pause pour reprendre les curseurs.
+- Importer une image : remplace la partie choisie. Ajuster largeur, hauteur et décalage autour du pivot. Les articulations sont prédéfinies.
+- Glisser un personnage sur la scène pour le déplacer. Ajouter un second personnage si souhaité.
+- Timeline : choisir un temps, régler les articulations, enregistrer une pose. Répéter puis lire. Le bouton cycle remplace les poses existantes par un cycle de marche.
+- Dialogue : choisir le personnage, le temps et la durée puis ajouter une bulle.
+- Sauvegarder en JSON pour retrouver le projet. Export SVG autonome échantillonné à 12 images/s, potentiellement volumineux avec des PNG. Les images importées restent matricielles.
